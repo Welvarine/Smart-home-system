@@ -2,7 +2,7 @@
 
 ## 📌 Project Overview
 
-The **Smart Home Care and Device Management System** is a frontend-based web application developed using **HTML, CSS, and JavaScript**. The system is designed to help modern households—especially parents—monitor and manage the usage of digital and smart home devices by children.
+The **Smart Home Care and Device Management System** is a frontend-based application design developed using **HTML, CSS, and JavaScript**. The system is designed to help modern households—especially parents—monitor and manage the usage of digital and smart home devices by children.
 
 With the rapid increase in smart appliances and digital devices in homes, parents face challenges such as excessive screen time, unsafe appliance usage, and poor digital habits. This system addresses these challenges by providing device control, monitoring, and rule enforcement to ensure safety, discipline, and responsible usage.
 
